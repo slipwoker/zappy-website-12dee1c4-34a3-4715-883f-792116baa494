@@ -2,13 +2,13 @@
 
 briża is a shoe store brand with a stylish, distinctive name that carries a light and breezy feel. The brand identity and target market are yet to be defined, but the unique name suggests a modern, fashion-forward retail concept in the footwear industry.
 
-Source: https://bri-a-12dee1c4.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הנעליים המושלמות לעבודה בחנות — briża
 
-URL: https://bri-a-12dee1c4.zappy5.app
+URL: https://example.com
 Description: גלו את הנעליים הכי נוחות לעובדים בחנויות שמשלבות סטייל ייחודי עם תמיכה לאורך כל היום. היכנסו עכשיו ל-briża ומצאו את הזוג שישנה לכם את חוויית העבודה.
 
 הנעליים המושלמות לעבודה בחנות — briża
@@ -438,7 +438,7 @@ briża מביאה גישה אוורירית ובוטיקית לעולם ההנע
 
 ## מאחורי המותג שמשנה את חוויית העמידה — briża
 
-URL: https://bri-a-12dee1c4.zappy5.app/brand-story
+URL: https://example.com/brand-story
 Description: הסיפור של briża נולד מהבנה שכל עובד בחנות זקוק לנעל שתרגיש כמו רוח קלילה. הכירו את החזון, העיצוב והתשוקה שמאחורי נעלי הריטייל המובילות בישראל.
 
 מאחורי המותג שמשנה את חוויית העמידה — briża
@@ -846,7 +846,7 @@ briża מלווה אותך בכל צעד – מאימון הבוקר ועד לפ
 
 ## לוקים שיהפכו כל משמרת למסלול תצוגה — briża
 
-URL: https://bri-a-12dee1c4.zappy5.app/lookbook
+URL: https://example.com/lookbook
 Description: היכנסו ללוקבוק של briża וגלו איך לשלב בין נעלי הריטייל הכי נוחות למראה אופנתי ומוקפד. קבלו השראה יומית לסטייל בעבודה שלא מתפשר על בריאות כפות הרגליים.
 
 לוקים שיהפכו כל משמרת למסלול תצוגה — briża
@@ -1168,7 +1168,7 @@ Description: היכנסו ללוקבוק של briża וגלו איך לשלב ב
 
 ## יש לכם שאלה? אנחנו כאן בשביל הרגליים שלכם — briża
 
-URL: https://bri-a-12dee1c4.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריכים עזרה בבחירת הנעליים המושלמות לעבודה? צרו קשר עם צוות briża עוד היום ונחזור אליכם עם ייעוץ אישי, מידות מדויקות והמלצות שיתאימו בדיוק לקצב שלכם בחנות.
 
 יש לכם שאלה? אנחנו כאן בשביל הרגליים שלכם — briża
@@ -1565,7 +1565,7 @@ Description: צריכים עזרה בבחירת הנעליים המושלמות 
 
 ## מוצרים
 
-URL: https://bri-a-12dee1c4.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - briża
 
 מוצרים - briża
@@ -1781,7 +1781,7 @@ Description: המוצרים שלנו - briża
 
 ## פרטי המוצר
 
-URL: https://bri-a-12dee1c4.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - briża
 
 פרטי המוצר - briża
@@ -1975,7 +1975,7 @@ Description: פרטי המוצר - briża
 
 ## מוצרים
 
-URL: https://bri-a-12dee1c4.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - briża
 
 מוצרים - briża
@@ -2193,7 +2193,7 @@ Description: מוצרים - briża
 
 ## מדיניות פרטיות
 
-URL: https://bri-a-12dee1c4.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2454,7 +2454,7 @@ briża ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי�
 
 ## הצהרת נגישות
 
-URL: https://bri-a-12dee1c4.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2724,7 +2724,7 @@ briża מחויבת להנגיש את השירותים לכלל הציבור. א
 
 ## תנאי שימוש
 
-URL: https://bri-a-12dee1c4.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -3013,7 +3013,7 @@ briża מספקת Footwear Retail דרך האתר. השירותים כפופים
 
 ## תודה רבה - briża
 
-URL: https://bri-a-12dee1c4.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה על פנייתך. ההודעה התקבלה בהצלחה ונציג מטעמנו יחזור אליך בהקדם עם מידע על הנעליים הטובות ביותר לעובדי קמעונאות.
 
 תודה רבה - briża

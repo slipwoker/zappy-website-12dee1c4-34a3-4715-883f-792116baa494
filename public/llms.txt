@@ -7,49 +7,49 @@
 ## Pages
 
 ### בית
-https://bri-a-12dee1c4.zappy5.app
+https://example.com
 גלו את הנעליים הכי נוחות לעובדים בחנויות שמשלבות סטייל ייחודי עם תמיכה לאורך כל היום. היכנסו עכשיו ל-briża ומצאו את הזוג שישנה לכם את חוויית העבודה.
 
 ### הסיפור שלנו
-https://bri-a-12dee1c4.zappy5.app/brand-story
+https://example.com/brand-story
 הסיפור של briża נולד מהבנה שכל עובד בחנות זקוק לנעל שתרגיש כמו רוח קלילה. הכירו את החזון, העיצוב והתשוקה שמאחורי נעלי הריטייל המובילות בישראל.
 
 ### לוקבוק
-https://bri-a-12dee1c4.zappy5.app/lookbook
+https://example.com/lookbook
 היכנסו ללוקבוק של briża וגלו איך לשלב בין נעלי הריטייל הכי נוחות למראה אופנתי ומוקפד. קבלו השראה יומית לסטייל בעבודה שלא מתפשר על בריאות כפות הרגליים.
 
 ### צור קשר
-https://bri-a-12dee1c4.zappy5.app/contact
+https://example.com/contact
 צריכים עזרה בבחירת הנעליים המושלמות לעבודה? צרו קשר עם צוות briża עוד היום ונחזור אליכם עם ייעוץ אישי, מידות מדויקות והמלצות שיתאימו בדיוק לקצב שלכם בחנות.
 
 ### Products
-https://bri-a-12dee1c4.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - briża
 
 ### Product Detail
-https://bri-a-12dee1c4.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - briża
 
 ### Category
-https://bri-a-12dee1c4.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - briża
 
 ### תודה רבה - briża
-https://bri-a-12dee1c4.zappy5.app/thank-you
+https://example.com/thank-you
 תודה על פנייתך. ההודעה התקבלה בהצלחה ונציג מטעמנו יחזור אליך בהקדם עם מידע על הנעליים הטובות ביותר לעובדי קמעונאות.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://bri-a-12dee1c4.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://bri-a-12dee1c4.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://bri-a-12dee1c4.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -77,8 +77,8 @@ Footwear Retail
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://bri-a-12dee1c4.zappy5.app/sitemap.xml
-- Robots: https://bri-a-12dee1c4.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://bri-a-12dee1c4.zappy5.app/llms-full.txt
-- Products (JSON): https://bri-a-12dee1c4.zappy5.app/products.json
-- Products (Google Merchant RSS): https://bri-a-12dee1c4.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
